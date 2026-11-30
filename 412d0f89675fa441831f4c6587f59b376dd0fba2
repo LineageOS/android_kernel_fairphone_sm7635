@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1063c50c_ee22a66b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37990
+      },
+      "writtenOn": "2026-11-30T14:37:57Z",
+      "side": 1,
+      "message": "I noticed that certain tick effects ignore strength:\nAndroids changed fallback mechanism (with remove_hidl_support) appears to drop the strength factor from settings, always using EFFECT_STRENGTH_MEDIUM. This only affects TEXTURE_TICK (used by CLOCK_TICK, TEXT_HANDLE_MOVE and SEGMENT_FREQUENT_TICK). Adding TEXTURE_TICK would be a HAL change and a change to the table here. I\u0027ll look into it",
+      "revId": "412d0f89675fa441831f4c6587f59b376dd0fba2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
